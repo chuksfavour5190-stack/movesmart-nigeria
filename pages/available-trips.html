@@ -1,0 +1,308 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Available Trips | MoveSmart</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/available-trips.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <nav class="navbar">
+
+            <a href="../index.html" class="logo">
+                <span class="logo-icon">M</span>
+                MoveSmart
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="../index.html">Book a trip</a></li>
+                <li><a href="#">My bookings</a></li>
+                <li><a href="#">Help centre</a></li>
+            </ul>
+
+            <div class="nav-buttons">
+                <a href="signin.html">Sign in</a>
+                <a href="signup.html" class="signup-btn">
+                    Create account
+                </a>
+            </div>
+
+        </nav>
+    </header>
+
+    <main class="trips-container">
+
+        <section class="trip-heading">
+
+            <h1>Available trips</h1>
+
+            <p class="journey-summary">
+                Abuja / FCT → Kaduna
+                • 24 November 2026
+                • 1 passenger
+            </p>
+
+        </section>
+
+        <section class="update-search">
+
+            <form class="search-form">
+
+                <div class="form-group">
+                    <label for="departure">From</label>
+                    <select id="departure" name="departure">
+                        <option>Abuja / FCT</option>
+                        <option>Lagos</option>
+                        <option>Kano</option>
+                        <option>Kaduna</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="destination">To</label>
+                    <select id="destination" name="destination">
+                        <option>Kaduna</option>
+                        <option>Abuja / FCT</option>
+                        <option>Lagos</option>
+                        <option>Kano</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="travel-date">Departure date</label>
+                    <input type="date" id="travel-date"
+                        name="travel-date" value="2026-11-24">
+                </div>
+
+                <div class="form-group">
+                    <label for="passengers">Passengers</label>
+                    <select id="passengers" name="passengers">
+                        <option value="1">1 passenger</option>
+                        <option value="2">2 passengers</option>
+                        <option value="3">3 passengers</option>
+                        <option value="4">4 passengers</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="update-btn">
+                    Update search
+                </button>
+
+            </form>
+
+        </section>
+
+        <div class="trips-layout">
+
+            <!-- 4. Filter Sidebar -->
+
+            <aside class="filter-sidebar">
+
+                <h2>Filter trips</h2>
+
+                <div class="filter-group">
+
+                    <h3>Departure time</h3>
+
+                    <label>
+                        <input type="checkbox" value="morning">
+                        Morning 6am–12pm
+                    </label>
+
+                    <label>
+                        <input type="checkbox" value="afternoon">
+                        Afternoon 12pm–5pm
+                    </label>
+
+                    <label>
+                        <input type="checkbox" value="evening">
+                        Evening 5pm–10pm
+                    </label>
+
+                </div>
+
+                <div class="filter-group">
+
+                    <h3>Bus type</h3>
+
+                    <label>
+                        <input type="checkbox" value="standard">
+                        Standard
+                    </label>
+
+                    <label>
+                        <input type="checkbox" value="executive">
+                        Executive
+                    </label>
+
+                </div>
+
+                <div class="filter-group">
+
+                    <h3>Fare range</h3>
+
+                    <label for="fare-range">
+                        ₦10,000 — ₦30,000
+                    </label>
+
+                    <input type="range" id="fare-range"
+                        min="10000" max="30000"
+                        value="30000" step="500">
+
+                </div>
+
+            </aside>
+
+            <section class="trip-results">
+
+                <!-- 5. Results Count and Sorting -->
+
+                <div class="results-header">
+
+                    <p id="trip-count">4 trips found</p>
+
+                    <label for="sort-trips">Sort by:</label>
+
+                    <select id="sort-trips">
+                        <option>Recommended</option>
+                        <option>Lowest price</option>
+                        <option>Highest price</option>
+                        <option>Earliest departure</option>
+                    </select>
+
+                </div>
+
+                <article class="trip-card">
+
+                    <div class="departure-info">
+                        <h3>07:00 AM</h3>
+                        <p>Abuja</p>
+                    </div>
+
+                    <div class="journey-info">
+                        <div class="journey-line"></div>
+                        <p>2h 45m • Direct</p>
+                    </div>
+
+                    <div class="arrival-info">
+                        <h3>Kaduna</h3>
+                        <p>Arrival estimate</p>
+                    </div>
+
+                    <div class="fare-info">
+                        <h3>₦12,500</h3>
+                        <p class="seats-left">8 seats left</p>
+                    </div>
+
+                    <a href="seat-selection.html"
+                        class="select-seat-btn">
+                        Select seats
+                    </a>
+
+                </article>
+
+                <article class="trip-card">
+
+                    <div class="departure-info">
+                        <h3>09:30 AM</h3>
+                        <p>Abuja</p>
+                    </div>
+
+                    <div class="journey-info">
+                        <div class="journey-line"></div>
+                        <p>2h 50m • Direct</p>
+                    </div>
+
+                    <div class="arrival-info">
+                        <h3>Kaduna</h3>
+                        <p>Arrival estimate</p>
+                    </div>
+
+                    <div class="fare-info">
+                        <h3>₦13,000</h3>
+                        <p class="seats-left">12 seats left</p>
+                    </div>
+
+                    <a href="seat-selection.html"
+                        class="select-seat-btn">
+                        Select seats
+                    </a>
+
+                </article>
+
+                <article class="trip-card">
+
+                    <div class="departure-info">
+                        <h3>12:15 PM</h3>
+                        <p>Abuja</p>
+                    </div>
+
+                    <div class="journey-info">
+                        <div class="journey-line"></div>
+                        <p>3h 00m • Direct</p>
+                    </div>
+
+                    <div class="arrival-info">
+                        <h3>Kaduna</h3>
+                        <p>Arrival estimate</p>
+                    </div>
+
+                    <div class="fare-info">
+                        <h3>₦11,800</h3>
+                        <p class="seats-left">4 seats left</p>
+                    </div>
+
+                    <a href="seat-selection.html"
+                        class="select-seat-btn">
+                        Select seats
+                    </a>
+
+                </article>
+
+                <article class="trip-card">
+
+                    <div class="departure-info">
+                        <h3>04:00 PM</h3>
+                        <p>Abuja</p>
+                    </div>
+
+                    <div class="journey-info">
+                        <div class="journey-line"></div>
+                        <p>2h 40m • Direct</p>
+                    </div>
+
+                    <div class="arrival-info">
+                        <h3>Kaduna</h3>
+                        <p>Arrival estimate</p>
+                    </div>
+
+                    <div class="fare-info">
+                        <h3>₦14,000</h3>
+                        <p class="seats-left">16 seats left</p>
+                    </div>
+
+                    <a href="seat-selection.html"
+                        class="select-seat-btn">
+                        Select seats
+                    </a>
+
+                </article>
+
+            </section>
+
+        </div>
+
+    </main>
+
+    <script src="../js/script.js"></script>
+
+</body>
+
+</html>
